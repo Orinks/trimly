@@ -1,0 +1,11 @@
+Metadata-Version: 2.1
+Briefcase-Version: 0.3.26
+Name: video_editor
+Formal-Name: Accessible Video Editor
+App-ID: com.videoeditor.app.video-editor
+Version: 0.0.1
+Home-page: https://github.com/user/video-editor
+Download-URL: https://github.com/user/video-editor
+Author: Joshua
+Author-email: user@example.com
+Summary: An accessible video and audio editor for Windows and macOS
